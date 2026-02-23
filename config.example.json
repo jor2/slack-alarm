@@ -1,0 +1,10 @@
+{
+    "alarm_on_all_dms": true,
+    "monitored_channels": {
+        "C01EXAMPLE": "channel-name"
+    },
+    "ignored_channels": {
+        "D01EXAMPLE": "Outlook Calendar"
+    },
+    "alarm_sound": "/path/to/alarm.wav"
+}
